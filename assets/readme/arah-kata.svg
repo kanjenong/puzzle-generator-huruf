@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <title id="title">Tiga arah penempatan kata</title>
+  <desc id="desc">Kata hanya ditempatkan ke tiga arah maju: mendatar dari kiri ke kanan, menurun dari atas ke bawah, dan diagonal dari kiri atas ke kanan bawah. Tidak ada kata yang terbalik.</desc>
+  <rect x="1" y="1" width="1198" height="358" rx="28" fill="#F3F4F6" stroke="#E5E7EB" stroke-width="2"/>
+  <g transform="translate(40 34)">
+    <rect width="340" height="292" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+    <text x="90.0" y="46.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">Q</text>
+    <text x="130.0" y="46.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">Z</text>
+    <text x="170.0" y="46.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">L</text>
+    <text x="210.0" y="46.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">W</text>
+    <text x="250.0" y="46.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">P</text>
+    <text x="90.0" y="86.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">M</text>
+    <text x="130.0" y="86.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">X</text>
+    <text x="170.0" y="86.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">E</text>
+    <text x="210.0" y="86.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">D</text>
+    <text x="250.0" y="86.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">B</text>
+    <rect x="74.0" y="102.0" width="32" height="32" rx="7" fill="#FEF08A" stroke="#FACC15" stroke-width="3.5"/>
+    <text x="90.0" y="126.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">K</text>
+    <rect x="114.0" y="102.0" width="32" height="32" rx="7" fill="#FEF08A" stroke="#FACC15" stroke-width="3.5"/>
+    <text x="130.0" y="126.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">A</text>
+    <rect x="154.0" y="102.0" width="32" height="32" rx="7" fill="#FEF08A" stroke="#FACC15" stroke-width="3.5"/>
+    <text x="170.0" y="126.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">T</text>
+    <rect x="194.0" y="102.0" width="32" height="32" rx="7" fill="#FEF08A" stroke="#FACC15" stroke-width="3.5"/>
+    <text x="210.0" y="126.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">A</text>
+    <text x="250.0" y="126.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">S</text>
+    <text x="90.0" y="166.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">G</text>
+    <text x="130.0" y="166.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">O</text>
+    <text x="170.0" y="166.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">Y</text>
+    <text x="210.0" y="166.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">F</text>
+    <text x="250.0" y="166.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">R</text>
+    <text x="90.0" y="206.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">T</text>
+    <text x="130.0" y="206.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">W</text>
+    <text x="170.0" y="206.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">H</text>
+    <text x="210.0" y="206.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">C</text>
+    <text x="250.0" y="206.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">I</text>
+    <path d="M28 241 h22 m-8 -8 l8 8 l-8 8" fill="none" stroke="#4F46E5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="64" y="250" font-size="25" font-weight="800" fill="#111827">Mendatar</text>
+    <text x="28" y="276" font-size="19" fill="#4B5563">Dibaca dari kiri ke kanan</text>
+  </g>
+  <g transform="translate(430 34)">
+    <rect width="340" height="292" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+    <text x="90.0" y="46.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">Q</text>
+    <text x="130.0" y="46.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">Z</text>
+    <rect x="154.0" y="22.0" width="32" height="32" rx="7" fill="#FEF08A" stroke="#FACC15" stroke-width="3.5"/>
+    <text x="170.0" y="46.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">K</text>
+    <text x="210.0" y="46.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">W</text>
+    <text x="250.0" y="46.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">P</text>
+    <text x="90.0" y="86.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">M</text>
+    <text x="130.0" y="86.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">X</text>
+    <rect x="154.0" y="62.0" width="32" height="32" rx="7" fill="#FEF08A" stroke="#FACC15" stroke-width="3.5"/>
+    <text x="170.0" y="86.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">A</text>
+    <text x="210.0" y="86.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">D</text>
+    <text x="250.0" y="86.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">B</text>
+    <text x="90.0" y="126.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">V</text>
+    <text x="130.0" y="126.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">J</text>
+    <rect x="154.0" y="102.0" width="32" height="32" rx="7" fill="#FEF08A" stroke="#FACC15" stroke-width="3.5"/>
+    <text x="170.0" y="126.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">T</text>
+    <text x="210.0" y="126.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">N</text>
+    <text x="250.0" y="126.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">S</text>
+    <text x="90.0" y="166.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">G</text>
+    <text x="130.0" y="166.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">O</text>
+    <rect x="154.0" y="142.0" width="32" height="32" rx="7" fill="#FEF08A" stroke="#FACC15" stroke-width="3.5"/>
+    <text x="170.0" y="166.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">A</text>
+    <text x="210.0" y="166.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">F</text>
+    <text x="250.0" y="166.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">R</text>
+    <text x="90.0" y="206.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">T</text>
+    <text x="130.0" y="206.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">W</text>
+    <text x="170.0" y="206.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">H</text>
+    <text x="210.0" y="206.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">C</text>
+    <text x="250.0" y="206.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">I</text>
+    <path d="M39 230 v22 m-8 -8 l8 8 l8 -8" fill="none" stroke="#4F46E5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="64" y="250" font-size="25" font-weight="800" fill="#111827">Menurun</text>
+    <text x="28" y="276" font-size="19" fill="#4B5563">Dibaca dari atas ke bawah</text>
+  </g>
+  <g transform="translate(820 34)">
+    <rect width="340" height="292" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+    <rect x="74.0" y="22.0" width="32" height="32" rx="7" fill="#FEF08A" stroke="#FACC15" stroke-width="3.5"/>
+    <text x="90.0" y="46.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">K</text>
+    <text x="130.0" y="46.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">Z</text>
+    <text x="170.0" y="46.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">L</text>
+    <text x="210.0" y="46.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">W</text>
+    <text x="250.0" y="46.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">P</text>
+    <text x="90.0" y="86.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">M</text>
+    <rect x="114.0" y="62.0" width="32" height="32" rx="7" fill="#FEF08A" stroke="#FACC15" stroke-width="3.5"/>
+    <text x="130.0" y="86.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">A</text>
+    <text x="170.0" y="86.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">E</text>
+    <text x="210.0" y="86.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">D</text>
+    <text x="250.0" y="86.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">B</text>
+    <text x="90.0" y="126.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">V</text>
+    <text x="130.0" y="126.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">J</text>
+    <rect x="154.0" y="102.0" width="32" height="32" rx="7" fill="#FEF08A" stroke="#FACC15" stroke-width="3.5"/>
+    <text x="170.0" y="126.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">T</text>
+    <text x="210.0" y="126.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">N</text>
+    <text x="250.0" y="126.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">S</text>
+    <text x="90.0" y="166.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">G</text>
+    <text x="130.0" y="166.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">O</text>
+    <text x="170.0" y="166.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">Y</text>
+    <rect x="194.0" y="142.0" width="32" height="32" rx="7" fill="#FEF08A" stroke="#FACC15" stroke-width="3.5"/>
+    <text x="210.0" y="166.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">A</text>
+    <text x="250.0" y="166.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">R</text>
+    <text x="90.0" y="206.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">T</text>
+    <text x="130.0" y="206.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">W</text>
+    <text x="170.0" y="206.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">H</text>
+    <text x="210.0" y="206.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">C</text>
+    <text x="250.0" y="206.3" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">I</text>
+    <path d="M30 232 l18 18 m-12 0 h12 v-12" fill="none" stroke="#4F46E5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="64" y="250" font-size="25" font-weight="800" fill="#111827">Diagonal</text>
+    <text x="28" y="276" font-size="19" fill="#4B5563">Dari kiri atas ke kanan bawah</text>
+  </g>
+</svg>
